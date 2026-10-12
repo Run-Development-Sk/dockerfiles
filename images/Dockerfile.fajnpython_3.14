@@ -80,6 +80,8 @@ RUN rm -f /etc/apt/sources.list.d/yarn.list \
         bubblewrap \
         # `libatomic1` is required by Node.js 25+ as a runtime dependency
         libatomic1 \
+        # `ffmpeg` to process audio and video files
+        ffmpeg \
         # `curl` to allow use of `curl` command
         curl \
         # `sudo` command

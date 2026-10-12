@@ -106,6 +106,8 @@ RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
         bubblewrap \
         # `libatomic1` is required by Node.js 25+ as a runtime dependency
         libatomic1 \
+        # `ffmpeg` to process audio and video files
+        ffmpeg \
         # `sudo` command
         sudo \
         # `jq` is like `grep`/`awk` but for JSON

@@ -113,6 +113,8 @@ RUN apt-get update -o Acquire::Check-Valid-Until=false && export DEBIAN_FRONTEND
         bubblewrap \
         # `libatomic1` is required by Node.js 25+ as a runtime dependency
         libatomic1 \
+        # `ffmpeg` to process audio and video files
+        ffmpeg \
         # `mysql` to allow access and import DB:
         # - `mysql -u root -proot -h db --default-character-set=utf8 -D project`
         # - `SOURCE dumpfile.sql`
